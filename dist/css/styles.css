@@ -1754,9 +1754,14 @@ ul, ol, dl {
 
 @media (max-width: 900px) {
   .bundle-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-5);
     padding: var(--space-5);
+  }
+
+  .bundle-card__main,
+  .bundle-card__buy {
+    min-width: 0;
   }
 }
 
