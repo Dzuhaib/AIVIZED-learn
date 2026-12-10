@@ -36,7 +36,7 @@ function render() {
   <section class="section section--tight" aria-label="Contact options">
     <div class="container">
       <div class="contact-grid">
-        <div class="contact-card contact-card--primary">
+        <div class="contact-card contact-card--primary" data-animate>
           <p class="contact-card__kicker">Channel 01</p>
           <span class="contact-card__icon">${icon('whatsapp')}</span>
           <h2 class="contact-card__title">WhatsApp</h2>
@@ -48,7 +48,7 @@ function render() {
             'btn--lg contact-card__btn'
           )}
         </div>
-        <div class="contact-card">
+        <div class="contact-card" data-animate>
           <p class="contact-card__kicker">Channel 02</p>
           <span class="contact-card__icon">${icon('mail')}</span>
           <h2 class="contact-card__title">Email</h2>
@@ -71,7 +71,7 @@ function render() {
       <ol class="principle-grid">
         ${STEPS.map(
           (s, i) => `
-          <li class="principle-card">
+          <li class="principle-card" data-animate>
             <span class="principle-card__num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
             <h3 class="principle-card__title">${escapeHtml(s.title)}</h3>
             <p class="principle-card__text">${escapeHtml(s.text)}</p>

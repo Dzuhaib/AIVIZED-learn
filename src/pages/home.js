@@ -104,7 +104,7 @@ function whySection() {
       <ul class="why-grid">
         ${WHY.map(
           (item, i) => `
-          <li class="why-card">
+          <li class="why-card" data-animate>
             <span class="why-card__index" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
             <span class="why-card__icon">${icon(item.icon)}</span>
             <h3 class="why-card__title">${escapeHtml(item.title)}</h3>
@@ -122,7 +122,7 @@ function aboutSection() {
   return `
   <section class="section section--bordered" aria-labelledby="about-title">
     <div class="container about-split">
-      <div class="about-split__copy">
+      <div class="about-split__copy" data-animate>
         ${sectionHeading({
           eyebrow: 'About us',
           title: 'Simple courses. Real results.',
@@ -134,7 +134,7 @@ function aboutSection() {
         </div>
         <a class="text-link" href="/about/">More about how we teach ${icon('arrowRight')}</a>
       </div>
-      <dl class="about-stats">
+      <dl class="about-stats" data-animate>
         <div class="about-stats__item">
           <dt>Courses</dt>
           <dd>${courses.length}</dd>

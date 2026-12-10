@@ -2873,6 +2873,34 @@ body.popup-open {
   }
 }
 
+/* ---------------------------------------------------- animated content */
+
+.animate-ready [data-animate] {
+  opacity: 0;
+  filter: blur(4px);
+  transform: translateY(16px);
+  transition:
+    opacity 620ms cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform 620ms cubic-bezier(0.22, 0.61, 0.36, 1),
+    filter 620ms cubic-bezier(0.22, 0.61, 0.36, 1);
+  transition-delay: var(--animate-delay, 0ms);
+}
+
+.animate-ready [data-animate].is-in {
+  opacity: 1;
+  filter: none;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ready [data-animate] {
+    opacity: 1;
+    filter: none;
+    transform: none;
+    transition: none;
+  }
+}
+
 /* ---------------------------------------------------- misc */
 
 @media (prefers-reduced-motion: reduce) {

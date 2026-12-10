@@ -202,6 +202,58 @@
     window.setInterval(cdTick, 1000);
   }
 
+  /* -------------------------------------------- animated content */
+
+  var animateTargets = Array.prototype.slice.call(
+    document.querySelectorAll('[data-animate]')
+  );
+
+  if (animateTargets.length) {
+    document.documentElement.classList.add('animate-ready');
+
+    var prefersReduced = window.matchMedia
+      ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      : false;
+
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+      animateTargets.forEach(function (el) {
+        el.classList.add('is-in');
+      });
+    } else {
+      var siblingCounts = new Map();
+
+      animateTargets.forEach(function (el) {
+        var parent = el.parentNode;
+        var index = siblingCounts.get(parent) || 0;
+
+        if (index > 0) {
+          el.style.setProperty(
+            '--animate-delay',
+            Math.min(index * 70, 350) + 'ms'
+          );
+        }
+
+        siblingCounts.set(parent, index + 1);
+      });
+
+      var animateObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in');
+              animateObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -5% 0px' }
+      );
+
+      animateTargets.forEach(function (el) {
+        animateObserver.observe(el);
+      });
+    }
+  }
+
   /* -------------------------------------------- course catalogue filter */
 
   var grid = document.querySelector('[data-course-grid]');

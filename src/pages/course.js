@@ -37,7 +37,7 @@ function courseHero(course) {
         { label: 'All Courses', href: '/courses/' },
         { label: course.title }
       ])}
-      <div class="course-hero__grid">
+      <div class="course-hero__grid" data-animate>
         <div class="course-hero__copy">
           <div class="course-hero__chips">
             ${categoryChip(course.category)}

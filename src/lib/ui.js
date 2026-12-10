@@ -76,7 +76,7 @@ function sectionHeading({ eyebrow, title, text = '', align = 'left', id = '', le
   const idAttr = id ? ` id="${id}"` : '';
   const tag = level === 1 ? 'h1' : 'h2';
   return `
-    <header class="section-head${alignCls}"${idAttr}>
+    <header class="section-head${alignCls}"${idAttr} data-animate>
       ${eyebrow ? `<p class="eyebrow">${escapeHtml(eyebrow)}</p>` : ''}
       <${tag} class="section-title">${title}</${tag}>
       ${text ? `<p class="section-text">${text}</p>` : ''}
@@ -162,7 +162,7 @@ function courseCard(course) {
           </a>`;
 
   return `
-    <article class="course-card${isSoon ? ' course-card--static' : ''}" data-course-card data-category="${escapeHtml(course.category)}" data-title="${escapeHtml(course.title.toLowerCase())}">
+    <article class="course-card${isSoon ? ' course-card--static' : ''}" data-course-card data-animate data-category="${escapeHtml(course.category)}" data-title="${escapeHtml(course.title.toLowerCase())}">
       ${media}
       <div class="course-card__body">
         <div class="course-card__top">
@@ -196,7 +196,7 @@ function courseCard(course) {
 
 function accordion(items, groupName) {
   return `
-    <div class="accordion" data-accordion="${escapeHtml(groupName)}">
+    <div class="accordion" data-accordion="${escapeHtml(groupName)}" data-animate>
       ${items
         .map(
           (item, i) => `
@@ -299,7 +299,7 @@ function ctaBand({
     : `<div class="cta-band__action">${cta}</div>`;
 
   return `
-    <div class="cta-band">
+    <div class="cta-band" data-animate>
       <div class="cta-band__copy">
         <p class="cta-band__kicker">Next step</p>
         <h2 class="cta-band__title">${escapeHtml(title)}</h2>
@@ -345,7 +345,7 @@ function bundlePanel() {
     .join('');
 
   return `
-    <article class="bundle-card" data-bundle-panel hidden>
+    <article class="bundle-card" data-bundle-panel hidden data-animate>
       <div class="bundle-card__main">
         <div class="bundle-card__head">
           <span class="chip chip--bundle">Bundle deal</span>

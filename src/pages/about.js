@@ -73,7 +73,7 @@ function render() {
       <ol class="principle-grid">
         ${PRINCIPLES.map(
           (p, i) => `
-          <li class="principle-card">
+          <li class="principle-card" data-animate>
             <span class="principle-card__num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
             <h3 class="principle-card__title">${escapeHtml(p.title)}</h3>
             <p class="principle-card__text">${escapeHtml(p.text)}</p>
@@ -93,7 +93,7 @@ function render() {
       <ul class="why-grid why-grid--four">
         ${VALUE.map(
           (v, i) => `
-          <li class="why-card">
+          <li class="why-card" data-animate>
             <span class="why-card__index" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
             <span class="why-card__icon">${icon(v.icon)}</span>
             <h3 class="why-card__title">${escapeHtml(v.title)}</h3>
@@ -101,7 +101,7 @@ function render() {
           </li>`
         ).join('')}
       </ul>
-      <dl class="about-stats about-stats--inline">
+      <dl class="about-stats about-stats--inline" data-animate>
         <div class="about-stats__item"><dt>Courses</dt><dd>${courses.length}</dd></div>
         <div class="about-stats__item"><dt>Modules</dt><dd>${totalModules}</dd></div>
         <div class="about-stats__item"><dt>Classes</dt><dd>Live</dd></div>
