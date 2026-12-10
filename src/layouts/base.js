@@ -2,7 +2,7 @@
 
 const site = require('../../config/site');
 const { escapeHtml, absoluteUrl } = require('../lib/helpers');
-const { nav, footer } = require('../lib/chrome');
+const { nav, footer, mobileDock, waFloat } = require('../lib/chrome');
 const { bundlePopup } = require('../lib/ui');
 
 const DEFAULT_OG_IMAGE = '/images/og-cover.png';
@@ -88,6 +88,8 @@ function renderPage({
 ${body}
   </main>
   ${footer()}
+  ${mobileDock(path)}
+  ${waFloat()}
   ${bundlePopup()}
   <script src="/js/ghost-fibers.js" defer></script>
   <script src="/js/main.js" defer></script>

@@ -165,6 +165,43 @@
     });
   }
 
+  /* -------------------------------------------- offer countdown */
+
+  var countdown = document.querySelector('[data-countdown]');
+  if (countdown) {
+    var cdTarget = new Date(countdown.getAttribute('data-countdown')).getTime();
+    var cdNodes = {};
+    Array.prototype.slice
+      .call(countdown.querySelectorAll('[data-cd]'))
+      .forEach(function (node) {
+        cdNodes[node.getAttribute('data-cd')] = node;
+      });
+
+    var cdPad = function (value, size) {
+      return String(value).padStart(size, '0');
+    };
+
+    var cdSet = function (key, value) {
+      var node = cdNodes[key];
+      if (!node || node.textContent === value) return;
+      node.textContent = value;
+      node.classList.remove('is-tick');
+      void node.offsetWidth;
+      node.classList.add('is-tick');
+    };
+
+    var cdTick = function () {
+      var diff = Math.max(0, cdTarget - Date.now());
+      cdSet('d', cdPad(Math.floor(diff / 86400000), 2));
+      cdSet('h', cdPad(Math.floor((diff % 86400000) / 3600000), 2));
+      cdSet('m', cdPad(Math.floor((diff % 3600000) / 60000), 2));
+      cdSet('s', cdPad(Math.floor((diff % 60000) / 1000), 2));
+    };
+
+    cdTick();
+    window.setInterval(cdTick, 1000);
+  }
+
   /* -------------------------------------------- course catalogue filter */
 
   var grid = document.querySelector('[data-course-grid]');

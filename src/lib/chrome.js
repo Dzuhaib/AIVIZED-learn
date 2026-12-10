@@ -34,6 +34,14 @@ function nav(activePath) {
           <span class="promo-bar__label">Launch offer</span>
           All courses <s>Rs 5,000</s> <strong>Rs 3,000</strong> — until 2027
         </p>
+        <span class="promo-bar__countdown" data-countdown="2027-01-01T00:00:00+05:00"
+          aria-label="Offer countdown to 1 January 2027">
+          <span class="promo-bar__cd-label">Ends in</span>
+          <span class="promo-bar__cd-unit"><strong data-cd="d">00</strong><span>d</span></span>
+          <span class="promo-bar__cd-unit"><strong data-cd="h">00</strong><span>h</span></span>
+          <span class="promo-bar__cd-unit"><strong data-cd="m">00</strong><span>m</span></span>
+          <span class="promo-bar__cd-unit"><strong data-cd="s">00</strong><span>s</span></span>
+        </span>
         <a class="promo-bar__link" href="/courses/">Claim offer${icon('arrowRight')}</a>
       </div>
     </div>
@@ -104,4 +112,44 @@ function footer() {
   </footer>`;
 }
 
-module.exports = { logo, nav, footer };
+function mobileDock(activePath) {
+  const items = [
+    { label: 'Home', href: '/', icon: 'home' },
+    { label: 'Courses', href: '/courses/', icon: 'book' },
+    { label: 'Contact', href: '/contact/', icon: 'mail' }
+  ];
+
+  const isActive = (href) =>
+    href === '/' ? activePath === '/' : activePath.startsWith(href.replace(/\/$/, ''));
+
+  const links = items
+    .map((item) => {
+      const active = isActive(item.href);
+      return `<a class="mobile-dock__item${active ? ' mobile-dock__item--active' : ''}" href="${
+        item.href
+      }"${active ? ' aria-current="page"' : ''}>${icon(item.icon)}<span>${escapeHtml(
+        item.label
+      )}</span></a>`;
+    })
+    .join('');
+
+  return `
+  <nav class="mobile-dock" aria-label="Quick navigation">
+    ${links}
+    <a class="mobile-dock__item mobile-dock__item--wa" href="${waLink(
+      'Hi! I want to know more about your courses.'
+    )}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')}<span>WhatsApp</span></a>
+  </nav>`;
+}
+
+function waFloat() {
+  return `
+  <a class="wa-float" href="${waLink(
+    'Hi! I have a question about the courses.'
+  )}" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <span class="wa-float__label" aria-hidden="true">Chat with us</span>
+    <span class="wa-float__btn">${icon('whatsapp')}</span>
+  </a>`;
+}
+
+module.exports = { logo, nav, footer, mobileDock, waFloat };

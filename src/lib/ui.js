@@ -33,7 +33,8 @@ const ICONS = {
   meet:
     '<rect x="2.5" y="7.5" width="2.75" height="9" rx="1.375"/><rect x="7" y="7.5" width="8.5" height="9" rx="1.5"/><path d="m15.5 11 5.5-3v9l-5.5-3z" stroke-linejoin="round"/>',
   sparkle: '<path d="M12 4.5c.6 3.6 2.4 5.4 6 6-3.6.6-5.4 2.4-6 6-.6-3.6-2.4-5.4-6-6 3.6-.6 5.4-2.4 6-6Z" stroke-linejoin="round"/>',
-  compass: '<circle cx="12" cy="12" r="8.25"/><path d="m14.75 9.25-1.5 4-4 1.5 1.5-4Z" stroke-linejoin="round"/>'
+  compass: '<circle cx="12" cy="12" r="8.25"/><path d="m14.75 9.25-1.5 4-4 1.5 1.5-4Z" stroke-linejoin="round"/>',
+  home: '<path d="M4.5 10.5 12 4.5l7.5 6v8.25a.75.75 0 0 1-.75.75h-4.25V14.5H9.5V19.5H5.25a.75.75 0 0 1-.75-.75Z" stroke-linejoin="round"/>'
 };
 
 function icon(name, cls = '') {
