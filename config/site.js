@@ -2,7 +2,7 @@
 
 module.exports = {
   brand: 'AIVIZED Learn',
-  tagline: 'Practical courses for the AI automation era.',
+  tagline: 'Live, practical courses in AI automation and faceless content.',
   whatsappNumber: '923390349804',
   whatsappDisplay: '+92 339 0349804',
   email: 'info@aivized.com',

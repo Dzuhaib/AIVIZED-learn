@@ -344,7 +344,7 @@ function bundlePanel() {
         </p>
         <span class="bundle-card__save">You save ${escapeHtml(formatPrice(bundle.savings))}</span>
         <a class="btn btn-whatsapp btn--lg bundle-card__cta" href="${waLink(message)}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')}<span>Get the Bundle</span></a>
-        <p class="bundle-card__note">Lifetime access · Pay on WhatsApp · Support included</p>
+        <p class="bundle-card__note">Live classes · Pay on WhatsApp · Support included</p>
       </div>
     </article>`;
 }
@@ -387,7 +387,7 @@ function bundlePopup() {
       </div>
       <a class="btn btn-whatsapp btn--lg promo-popup__cta" href="${waLink(message)}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')}<span>Get the Bundle</span></a>
       <button class="promo-popup__dismiss" type="button" data-popup-close>Maybe later</button>
-      <p class="promo-popup__note">Muse AI account free · Lifetime access · Pay on WhatsApp</p>
+      <p class="promo-popup__note">Muse AI account free · Live classes · Pay on WhatsApp</p>
     </div>
   </div>`;
 }

@@ -110,8 +110,8 @@ const courses = [
         answer: 'No. This course is designed for complete beginners. We use visual, no-code tools and explain every concept from first principles.'
       },
       {
-        question: 'How long do I have access to the course?',
-        answer: 'You get lifetime access to all lessons and future updates of this course, so you can learn at your own pace and return whenever you need a refresher.'
+        question: 'How do the live classes and lessons work?',
+        answer: 'You get live classes on Zoom and Google Meet plus access to all lessons and future updates of this course, so you can learn at your own pace and ask questions live.'
       },
       {
         question: 'What tools will I need?',
@@ -129,7 +129,7 @@ const courses = [
     meta: {
       title: 'AI Automation Fundamentals — Beginner Course | AIVIZED Learn',
       description:
-        'A simple 6-week beginner course in AI automation. Build your first working workflows with no-code tools. Lifetime access, enrol on WhatsApp.'
+        'A simple 6-week beginner course in AI automation. Build your first working workflows with no-code tools. Live classes on Zoom and Google Meet, enrol on WhatsApp.'
     }
   },
 
@@ -273,8 +273,8 @@ const courses = [
         answer: 'Absolutely — a full module covers hosting, scaling and maintenance. Students receive a deployment checklist and reference configuration.'
       },
       {
-        question: 'How long do I have access?',
-        answer: 'Lifetime access, including all future updates to the curriculum.'
+        question: 'How do the live classes work?',
+        answer: 'Live classes on Zoom and Google Meet, plus all future updates to the curriculum.'
       },
       {
         question: 'How do I enrol?',
@@ -388,8 +388,8 @@ const courses = [
         answer: 'Prompt lists give you outputs for someone else’s task. This course teaches a framework and builds a system around your own work, so the results stay consistent long after the course ends.'
       },
       {
-        question: 'How long do I have access?',
-        answer: 'Lifetime access to all lessons and updates.'
+        question: 'How do the live classes work?',
+        answer: 'Live classes on Zoom and Google Meet, plus all lessons and updates.'
       },
       {
         question: 'How do I enrol?',
@@ -399,7 +399,7 @@ const courses = [
     meta: {
       title: 'ChatGPT Productivity Systems — 4-Week Course | AIVIZED Learn',
       description:
-        'A 4-week course to build reusable ChatGPT prompt systems for writing, research and planning. Simple steps, lifetime access. Enrol on WhatsApp.'
+        'A 4-week course to build reusable ChatGPT prompt systems for writing, research and planning. Simple steps, live classes. Enrol on WhatsApp.'
     }
   },
 
@@ -523,8 +523,8 @@ const courses = [
         answer: 'No. The LLM modules can be completed within free API credit tiers, and we also show how to test locally before spending anything.'
       },
       {
-        question: 'How long do I have access?',
-        answer: 'Lifetime access, including future updates.'
+        question: 'How do the live classes work?',
+        answer: 'Live classes on Zoom and Google Meet, plus future updates.'
       },
       {
         question: 'How do I enrol?',
@@ -658,8 +658,8 @@ const courses = [
         answer: 'Course exercises are designed to stay within free or low-cost API tiers, and we teach techniques for reducing token spend that you will use in production anyway.'
       },
       {
-        question: 'How long do I have access?',
-        answer: 'Lifetime access, including future curriculum updates.'
+        question: 'How do the live classes work?',
+        answer: 'Live classes on Zoom and Google Meet, plus future curriculum updates.'
       },
       {
         question: 'How do I enrol?',
@@ -783,8 +783,8 @@ const courses = [
         answer: 'Yes. Proposal, scope, SOP, case-study and metrics templates are included and you build your customised versions during the course.'
       },
       {
-        question: 'How long do I have access?',
-        answer: 'Lifetime access to lessons and template updates.'
+        question: 'How do the live classes work?',
+        answer: 'Live classes on Zoom and Google Meet, plus lesson and template updates.'
       },
       {
         question: 'How do I enrol?',
@@ -907,8 +907,8 @@ const courses = [
         answer: 'You will have a working pipeline within the week. Growth after that depends on niche, volume and iteration — we teach you the measurement loop, not empty promises.'
       },
       {
-        question: 'How long do I have access?',
-        answer: 'Lifetime access to all lessons and future updates.'
+        question: 'How do the live classes work?',
+        answer: 'Live classes on Zoom and Google Meet, plus all lessons and future updates.'
       },
       {
         question: 'How do I enrol?',
@@ -918,7 +918,7 @@ const courses = [
     meta: {
       title: 'TikTok Faceless Automation — 1-Week Course | AIVIZED Learn',
       description:
-        'Build a faceless TikTok account: niche research, AI scripts, videos and scheduled posting. 1 week, lifetime access. Enrol on WhatsApp.'
+        'Build a faceless TikTok account: niche research, AI scripts, videos and scheduled posting. 1 week, live classes. Enrol on WhatsApp.'
     }
   },
 
@@ -1031,8 +1031,8 @@ const courses = [
         answer: 'With the pipeline in place, 3–5 hours per week is realistic for a consistent upload schedule — less once your templates mature.'
       },
       {
-        question: 'How long do I have access?',
-        answer: 'Lifetime access, including future curriculum updates.'
+        question: 'How do the live classes work?',
+        answer: 'Live classes on Zoom and Google Meet, plus future curriculum updates.'
       },
       {
         question: 'How do I enrol?',
@@ -1042,7 +1042,7 @@ const courses = [
     meta: {
       title: 'YouTube Faceless Automation — 1-Week Course | AIVIZED Learn',
       description:
-        'Build a faceless YouTube channel: research, scripts, voiceover, editing and upload automation. 1 week, lifetime access. Enrol on WhatsApp.'
+        'Build a faceless YouTube channel: research, scripts, voiceover, editing and upload automation. 1 week, live classes. Enrol on WhatsApp.'
     }
   },
 
@@ -1141,8 +1141,8 @@ const courses = [
         answer: 'Yes — the course is designed for starting from zero, including profile setup and the first month of content.'
       },
       {
-        question: 'How long do I have access?',
-        answer: 'Lifetime access to all lessons and updates.'
+        question: 'How do the live classes work?',
+        answer: 'Live classes on Zoom and Google Meet, plus all lessons and updates.'
       },
       {
         question: 'Do I need paid tools?',

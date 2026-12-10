@@ -28,7 +28,7 @@ const WHY = [
   {
     icon: 'calendar',
     title: 'Learn at your pace',
-    text: 'Lifetime access and short lessons. Study when it suits you and come back any time.'
+    text: 'Live classes and short lessons. Join sessions when they run and learn at your own pace.'
   },
   {
     icon: 'career',
@@ -44,7 +44,7 @@ function heroSection() {
     <div class="container hero__inner">
       <p class="eyebrow">Practical online courses</p>
       <h1 class="hero__title" id="hero-title">Learn Practical Skills.<br>Get Real Results.</h1>
-      <p class="hero__text">Short, hands-on courses in AI automation and faceless content. Simple lessons, real projects and lifetime access — enrol in minutes on WhatsApp.</p>
+      <p class="hero__text">Short, hands-on courses in AI automation and faceless content. Simple lessons, real projects and live classes — enrol in minutes on WhatsApp.</p>
       <div class="hero__actions">
         ${buttonPrimary('/courses/', 'Browse Courses')}
         ${buttonSecondary('/courses/?bundle=1', 'Faceless Bundle — Rs 5,000')}
@@ -148,8 +148,8 @@ function aboutSection() {
           <dd>${new Set(courses.map((c) => c.category)).size}</dd>
         </div>
         <div class="about-stats__item">
-          <dt>Access</dt>
-          <dd>Lifetime</dd>
+          <dt>Classes</dt>
+          <dd>Live</dd>
         </div>
       </dl>
     </div>
@@ -183,9 +183,9 @@ function render() {
 
   return {
     path: '/index.html',
-    title: `${site.brand} — Practical Courses in AI Automation & Faceless Content`,
+    title: `${site.brand} — Live Courses in AI Automation & Faceless Content`,
     description:
-      'Practical courses in AI automation, faceless content, n8n, ChatGPT and Python. Clear prices, lifetime access, enrol directly on WhatsApp.',
+      'Live, practical courses in AI automation, faceless content, n8n, ChatGPT and Python. Clear prices, real projects, enrol directly on WhatsApp.',
     body,
     jsonLd: [itemList]
   };

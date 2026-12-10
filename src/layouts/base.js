@@ -10,13 +10,24 @@ const DEFAULT_OG_IMAGE = '/images/og-cover.png';
 function organizationSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
+    '@type': ['Organization', 'EducationalOrganization'],
     '@id': `${site.siteUrl}/#organization`,
     name: site.brand,
+    alternateName: 'AIVIZED',
     url: site.siteUrl,
+    logo: absoluteUrl('/images/aivized-icon.png'),
+    image: absoluteUrl(DEFAULT_OG_IMAGE),
     email: site.email,
+    telephone: `+${site.whatsappNumber}`,
     description: site.tagline,
-    sameAs: site.socials.map((s) => s.href)
+    sameAs: site.socials.map((s) => s.href),
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'customer support',
+      email: site.email,
+      telephone: `+${site.whatsappNumber}`,
+      availableLanguage: 'English'
+    }
   };
 }
 

@@ -74,7 +74,7 @@ function render() {
     name: bundle.title,
     description: `All 3 faceless automation courses — TikTok, YouTube and Instagram — bundled for ${formatPrice(
       bundle.price
-    )}. Lifetime access, enrol on WhatsApp.`,
+      )}. Live classes on Zoom and Google Meet, enrol on WhatsApp.`,
     url: `${site.siteUrl}/courses/`,
     image: [`${site.siteUrl}/images/covers/tiktok-faceless-automation.svg`],
     offers: {
@@ -89,9 +89,9 @@ function render() {
 
   return {
     path: '/courses/index.html',
-    title: `All Courses | ${site.brand}`,
+    title: `All Courses — AI Automation, Faceless Content & n8n | ${site.brand}`,
     description:
-      'Browse all courses — AI automation, faceless content, n8n, ChatGPT, Python and AI agents. Clear prices, full syllabus, enrol on WhatsApp. Faceless bundle: 3 courses for Rs 5,000.',
+      'Browse all courses — AI automation, faceless content, n8n, ChatGPT, Python and AI agents. Live classes on Zoom and Google Meet, clear prices, enrol on WhatsApp.',
     body,
     ogType: 'website',
     jsonLd: [bundleSchema]

@@ -27,7 +27,7 @@ const PRINCIPLES = [
 
 const VALUE = [
   { icon: 'layers', title: 'Clear structure', text: 'Each module follows the last, so you always know what to learn next.' },
-  { icon: 'shield', title: 'Lifetime access', text: 'Come back to any lesson whenever you need a refresher — at no extra cost.' },
+  { icon: 'meet', title: 'Live classes', text: 'Join live sessions on Zoom and Google Meet and get your questions answered as you learn.' },
   { icon: 'users', title: 'Real human support', text: 'Questions go straight to me on WhatsApp — not into a ticket queue.' },
   { icon: 'sparkle', title: 'Always up to date', text: 'Courses are updated as tools and practices change.' }
 ];
@@ -104,7 +104,7 @@ function render() {
       <dl class="about-stats about-stats--inline">
         <div class="about-stats__item"><dt>Courses</dt><dd>${courses.length}</dd></div>
         <div class="about-stats__item"><dt>Modules</dt><dd>${totalModules}</dd></div>
-        <div class="about-stats__item"><dt>Access</dt><dd>Lifetime</dd></div>
+        <div class="about-stats__item"><dt>Classes</dt><dd>Live</dd></div>
         <div class="about-stats__item"><dt>Support</dt><dd>WhatsApp</dd></div>
       </dl>
     </div>
@@ -129,7 +129,7 @@ function render() {
     path: '/about/index.html',
     title: `About | ${site.brand}`,
     description:
-      'About Zuhaib Ahmed and AIVIZED Learn — how I design simple, practical courses in AI automation and what every student gets.',
+      'About Zuhaib Ahmed and AIVIZED Learn — practical AI automation and faceless content courses with live classes on Zoom and Google Meet, real projects and WhatsApp support.',
     body
   };
 }
