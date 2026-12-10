@@ -132,11 +132,19 @@ function courseCard(course) {
       }<span class="price-now">${formatPrice(course.price)}</span></span>`
     : `<span class="course-card__price course-card__price--muted">Contact for pricing</span>`;
 
+  const soonHref = waLink(
+    `Hi! I'm interested in ${course.title}. Is it available yet? Please let me know when it starts.`
+  );
+
   const media = isSoon
     ? `<div class="course-card__media">
         <img src="${course.image}" alt="" width="640" height="360" loading="lazy" decoding="async">
         <span class="course-card__status">Coming soon</span>
         <span class="course-card__code">${escapeHtml(course.code)}</span>
+        <div class="course-card__soon">
+          <p class="course-card__soon-text"><strong>Pending course</strong> — this course is coming soon. Message us on WhatsApp if you're interested.</p>
+          <a class="btn btn-whatsapp course-card__soon-cta" href="${soonHref}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')}<span>Ask on WhatsApp</span></a>
+        </div>
       </div>`
     : `<a class="course-card__media" href="${href}" tabindex="-1" aria-hidden="true">
         <img src="${course.image}" alt="" width="640" height="360" loading="lazy" decoding="async">
@@ -169,7 +177,11 @@ function courseCard(course) {
         <p class="course-card__muse">${icon('sparkle')}<span>Muse AI account included free</span></p>
         <div class="course-card__footer">
           ${price}
-          ${cta}
+          ${
+            isSoon
+              ? `<a class="course-card__soon-link" href="${soonHref}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')}<span>Ask on WhatsApp</span></a>`
+              : cta
+          }
         </div>
       </div>
     </article>`;
