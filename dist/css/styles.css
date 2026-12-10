@@ -663,35 +663,50 @@ ul, ol, dl {
   color: var(--accent-2);
 }
 
-.hero__trust {
+.hero__muse {
   display: flex;
+  align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: var(--space-3) var(--space-6);
+  gap: var(--space-3);
   margin-top: var(--space-6);
   padding-top: var(--space-6);
 }
 
-.hero__trust-item {
+.muse-logo {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
-  color: var(--text-2);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 400;
-  letter-spacing: 0.04em;
+  gap: 8px;
 }
 
-.hero__trust-icon {
-  display: grid;
-  place-items: center;
+.muse-logo__img {
+  display: block;
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.muse-logo__word {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.muse-logo__ai {
   color: var(--accent-2);
 }
 
-.hero__trust-icon svg {
-  width: 16px;
-  height: 16px;
+.hero__muse-sep {
+  width: 1px;
+  height: 18px;
+  background: var(--border-strong);
+}
+
+.hero__muse-text {
+  color: var(--text-2);
+  font-size: 0.875rem;
+  font-weight: 500;
 }
 
 @media (max-width: 520px) {

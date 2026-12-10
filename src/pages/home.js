@@ -38,12 +38,6 @@ const WHY = [
 ];
 
 function heroSection() {
-  const trust = [
-    `${courses.length} practical courses`,
-    'Lifetime access',
-    'WhatsApp support'
-  ];
-
   return `
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero__fibers ghost-fibers-container" data-ghost-fibers aria-hidden="true"></div>
@@ -60,14 +54,14 @@ function heroSection() {
         <span class="hero__live-badge">${icon('zoom')}<span>Zoom</span></span>
         <span class="hero__live-badge">${icon('meet')}<span>Google Meet</span></span>
       </div>
-      <ul class="hero__trust">
-        ${trust
-          .map(
-            (item) =>
-              `<li class="hero__trust-item"><span class="hero__trust-icon" aria-hidden="true">${icon('check')}</span>${escapeHtml(item)}</li>`
-          )
-          .join('')}
-      </ul>
+      <div class="hero__muse">
+        <span class="muse-logo">
+          <img class="muse-logo__img" src="/images/muse-logo.png" alt="" width="30" height="30" decoding="async">
+          <span class="muse-logo__word">Muse<span class="muse-logo__ai">AI</span></span>
+        </span>
+        <span class="hero__muse-sep" aria-hidden="true"></span>
+        <span class="hero__muse-text">Free included with all courses</span>
+      </div>
     </div>
   </section>`;
 }
