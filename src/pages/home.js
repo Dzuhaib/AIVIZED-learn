@@ -42,7 +42,7 @@ function heroSection() {
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero__fibers ghost-fibers-container" data-ghost-fibers aria-hidden="true"></div>
     <div class="container hero__inner">
-      <p class="eyebrow">Live online classes</p>
+      <p class="eyebrow">Practical online courses</p>
       <h1 class="hero__title" id="hero-title">Learn Practical Skills.<br>Get Real Results.</h1>
       <p class="hero__text">Short, hands-on courses in AI automation and faceless content. Simple lessons, real projects and live classes — enrol in minutes on WhatsApp.</p>
       <div class="hero__actions">

@@ -175,6 +175,11 @@ function courseCard(course) {
           <li>${icon('layers')}<span>${course.curriculum.length} modules</span></li>
         </ul>
         <p class="course-card__muse">${icon('sparkle')}<span>Muse AI account included free</span></p>
+        ${
+          isSoon
+            ? `<p class="course-card__soon-note">Coming soon — if you're interested, contact us on WhatsApp.</p>`
+            : ''
+        }
         <div class="course-card__footer">
           ${price}
           ${

@@ -890,28 +890,31 @@ ul, ol, dl {
   pointer-events: auto;
 }
 
+.course-card__soon-note {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
 .course-card__soon-link {
-  display: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent-2);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+.course-card__soon-link svg {
+  width: 14px;
+  height: 14px;
 }
 
 @media (max-width: 860px) {
   .course-card__soon {
     display: none;
-  }
-
-  .course-card__soon-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    color: var(--accent-2);
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.02em;
-  }
-
-  .course-card__soon-link svg {
-    width: 14px;
-    height: 14px;
   }
 }
 
