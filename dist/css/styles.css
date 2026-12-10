@@ -693,10 +693,6 @@ ul, ol, dl {
   color: var(--text);
 }
 
-.muse-logo__ai {
-  color: var(--accent-2);
-}
-
 .hero__muse-sep {
   width: 1px;
   height: 18px;
