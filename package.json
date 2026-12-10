@@ -1,0 +1,11 @@
+{
+  "name": "learn-ai-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium dark-themed online course showcase website",
+  "scripts": {
+    "build": "node build.js",
+    "serve": "node serve.js",
+    "dev": "node build.js && node serve.js"
+  }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="YouTube Faceless Automation course cover">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#191919" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#111111"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="639" height="359" fill="none" stroke="#292929"/>
+
+  <g fill="#8B5CF6" fill-opacity="0.08" stroke="#8B5CF6" stroke-width="1.5">
+    <rect x="266" y="118" width="148" height="96" rx="14"/>
+  </g>
+  <path d="M320 145v42l38-21Z" fill="#A78BFA"/>
+
+  <g fill="#17122B" stroke="#8B5CF6" stroke-width="1.5">
+    <rect x="192" y="150" width="54" height="32" rx="4"/>
+    <rect x="436" y="118" width="62" height="32" rx="4"/>
+    <rect x="436" y="184" width="62" height="32" rx="4"/>
+  </g>
+  <g stroke="#A78BFA" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M246 166h14M414 140h14v-8h8M414 172h14v8h8"/>
+    <path d="m254 162 6 4-6 4M430 128l6 4-6 4M430 176l6 4-6 4"/>
+  </g>
+  <rect x="204" y="162" width="30" height="8" rx="2" fill="#A78BFA" fill-opacity="0.7"/>
+  <rect x="448" y="130" width="38" height="6" rx="2" fill="#A78BFA" fill-opacity="0.6"/>
+  <rect x="448" y="196" width="38" height="6" rx="2" fill="#A78BFA" fill-opacity="0.6"/>
+
+  <text x="28" y="46" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#A78BFA">FACELESS AUTOMATION</text>
+  <text x="28" y="334" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="500" letter-spacing="2.5" fill="#71717A">AIVIZED LEARN</text>
+</svg>
