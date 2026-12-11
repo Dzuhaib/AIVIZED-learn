@@ -49,7 +49,9 @@ function nav(activePath) {
       ${logo()}
       <nav class="nav" id="site-nav" aria-label="Main navigation">
         <div class="nav__links">${links}</div>
-        <a class="btn btn-primary nav__cta" href="/courses/">Consult Now</a>
+        <a class="btn btn-primary nav__cta" href="${waLink(
+          "Hi, I'd like a consultation about your courses. Could you please help me choose the right one?"
+        )}" target="_blank" rel="noopener noreferrer">Consult Now</a>
       </nav>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
         aria-label="Open menu" data-nav-toggle>

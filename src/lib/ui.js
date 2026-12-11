@@ -50,7 +50,10 @@ function icon(name, cls = '') {
 /* -------------------------------------------------------------- buttons */
 
 function buttonPrimary(href, label, extraClass = '') {
-  return `<a class="btn btn-primary${extraClass ? ' ' + extraClass : ''}" href="${href}">${label}</a>`;
+  const external = /^https?:/i.test(href)
+    ? ' target="_blank" rel="noopener noreferrer"'
+    : '';
+  return `<a class="btn btn-primary${extraClass ? ' ' + extraClass : ''}" href="${href}"${external}>${label}</a>`;
 }
 
 function buttonSecondary(href, label, extraClass = '') {
@@ -276,7 +279,9 @@ function ctaBand({
   title = 'Ready to Build a Skill That Pays?',
   text = 'Pick the course that fits your goal, or message us on WhatsApp and we will help you choose — it only takes a few minutes.',
   ctaLabel = 'Consult Now',
-  ctaHref = '/courses/',
+  ctaHref = waLink(
+    "Hi, I'd like a consultation about your courses. Could you please help me choose the right one?"
+  ),
   course = null,
   altCta = null
 } = {}) {
