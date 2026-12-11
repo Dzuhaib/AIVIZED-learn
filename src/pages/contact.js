@@ -11,9 +11,9 @@ const {
 } = require('../lib/ui');
 
 const STEPS = [
-  { title: 'Send us a message', text: 'Tap the WhatsApp button. The chat opens with a message ready — just add your question.' },
-  { title: 'Tell us your goal', text: 'Tell us which course you like, your experience and what you want to achieve.' },
-  { title: 'Get a clear answer', text: 'We reply with fit, price and enrolment steps — usually the same day.' }
+  { title: 'Tell us your goal', text: 'Tell us the skill you want, the work you want to do, or the income you are working toward.' },
+  { title: 'Get a straight answer', text: 'We reply with the right course, the price and what you will build — usually the same day.' },
+  { title: 'Start building', text: 'Enrol on WhatsApp and begin with a real project, not a long theory module.' }
 ];
 
 function render() {
@@ -24,8 +24,8 @@ function render() {
       <div class="page-hero__copy">
         ${sectionHeading({
           eyebrow: 'Contact',
-          title: 'Message us on WhatsApp',
-          text: 'Have a question about a course, price or enrolment? WhatsApp us — a real person answers, usually the same day.',
+          title: 'Talk to a real practitioner',
+          text: 'Questions about a course, a project or which skill pays best? WhatsApp us — a real person answers, usually the same day.',
           id: 'page-title',
           level: 1
         })}
@@ -40,7 +40,7 @@ function render() {
           <p class="contact-card__kicker">Channel 01</p>
           <span class="contact-card__icon">${icon('whatsapp')}</span>
           <h2 class="contact-card__title">WhatsApp</h2>
-          <p class="contact-card__text">The fastest way to ask about courses, pricing and enrolment. Works on desktop and mobile.</p>
+          <p class="contact-card__text">The fastest way to ask about courses, pricing and what you can build. Works on desktop and mobile.</p>
           <p class="contact-card__detail">${escapeHtml(site.whatsappDisplay)}</p>
           ${whatsappButton(
             null,
@@ -64,7 +64,7 @@ function render() {
     <div class="container">
       ${sectionHeading({
         eyebrow: 'What to expect',
-        title: 'How it works',
+        title: 'From question to first project',
         align: 'center',
         id: 'expect-title'
       })}
@@ -78,16 +78,16 @@ function render() {
           </li>`
         ).join('')}
       </ol>
-      <p class="contact-note">${icon('check')}<span>No bots, no ticket numbers — you talk to the team that builds the courses.</span></p>
+      <p class="contact-note">${icon('check')}<span>No bots, no ticket numbers — you talk to the people who build the courses.</span></p>
     </div>
   </section>
 
   <section class="section section--cta-plain" aria-label="Explore courses">
     <div class="container">
       ${ctaBand({
-        title: 'Not sure which course fits?',
-        text: 'Browse the catalogue first — every course page shows the full syllabus, outcomes and FAQs.',
-        ctaLabel: 'Browse Courses'
+        title: 'Not sure which skill fits?',
+        text: 'Tell us what you want to build or earn, and we will point you to the course that gets you there fastest.',
+        ctaLabel: 'Consult Now'
       })}
     </div>
   </section>`;
@@ -96,7 +96,7 @@ function render() {
     path: '/contact/index.html',
     title: `Contact | ${site.brand}`,
     description:
-      'Message us on WhatsApp or email with questions about courses, pricing and enrolment. A real person replies — usually the same day.',
+      'Talk to a real practitioner about courses, projects, pricing and which automation or faceless content skill pays best. WhatsApp or email — usually a same-day reply.',
     body
   };
 }

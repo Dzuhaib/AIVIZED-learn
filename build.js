@@ -10,6 +10,7 @@ const homePage = require('./src/pages/home');
 const coursesPage = require('./src/pages/courses');
 const coursePage = require('./src/pages/course');
 const aboutPage = require('./src/pages/about');
+const earningPage = require('./src/pages/earning');
 const contactPage = require('./src/pages/contact');
 
 const ROOT = __dirname;
@@ -66,7 +67,7 @@ function buildNotFound() {
       <div class="page-hero__copy">
         <p class="eyebrow">404</p>
         <h1 class="section-title" id="nf-title">Page not found</h1>
-        <p class="section-text">The page you are looking for does not exist or has been moved.</p>
+        <p class="section-text">That page does not exist or has moved. Head back home, or pick a course and start building something real.</p>
         <div class="hero__actions" style="justify-content:flex-start;margin-top:32px">
           <a class="btn btn-primary" href="/">Back to Home</a>
           <a class="btn btn-secondary" href="/courses/">Browse Courses</a>
@@ -99,6 +100,7 @@ function build() {
     coursesPage.render(),
     ...coursePage.renderAll(),
     aboutPage.render(),
+    earningPage.render(),
     contactPage.render()
   ];
 

@@ -42,9 +42,9 @@ function heroSection() {
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero__fibers ghost-fibers-container" data-ghost-fibers aria-hidden="true"></div>
     <div class="container hero__inner">
-      <p class="eyebrow">Practical online courses</p>
-      <h1 class="hero__title" id="hero-title">Learn Practical Skills.<br>Get Real Results.</h1>
-      <p class="hero__text">Short, hands-on courses in AI automation and faceless content. Simple lessons, real projects and live classes — enrol in minutes on WhatsApp.</p>
+      <p class="eyebrow">Live, practical courses</p>
+      <h1 class="hero__title" id="hero-title">Learn to Make Money Online<br>With Automation &amp; Faceless Social Media.</h1>
+      <p class="hero__text">Build a real online income with live, practical courses in AI automation and faceless social media. Simple lessons, real projects and direct help on WhatsApp — no experience needed.</p>
       <div class="hero__actions">
         ${buttonPrimary('/courses/', 'Browse Courses')}
         ${buttonSecondary('/courses/?bundle=1', 'Faceless Bundle — Rs 5,000')}
@@ -74,9 +74,9 @@ function featuredSection() {
     <div class="container">
       <div class="section-head-row">
         ${sectionHeading({
-          eyebrow: 'Featured courses',
-          title: 'Start with a popular course',
-          text: 'Clear prices, full syllabus on every page, and direct enrolment on WhatsApp. Want a better deal? Switch on the bundle below.',
+          eyebrow: 'Courses that build real skills',
+          title: 'Start with something you can actually use',
+          text: 'Every course is built around work you finish, not videos you watch. Pick a skill people pay for, learn at your pace, and get direct help on WhatsApp when you need it.',
           id: 'featured-title'
         })}
         <a class="section-head-row__link" href="/courses/">View all courses ${icon('arrowRight')}</a>
@@ -95,9 +95,9 @@ function whySection() {
   <section class="section" aria-labelledby="why-title">
     <div class="container">
       ${sectionHeading({
-        eyebrow: 'Why choose us',
-        title: 'Why students pick us',
-        text: 'Short lessons, real projects and honest prices — everything here helps you learn fast and use your skills right away.',
+        eyebrow: 'How we teach',
+        title: 'Four things every course gets right',
+        text: 'You learn by building, from people who do the work, at a pace that fits your life — and you leave with skills clients and employers already pay for.',
         align: 'center',
         id: 'why-title'
       })}
@@ -124,13 +124,13 @@ function aboutSection() {
     <div class="container about-split">
       <div class="about-split__copy" data-animate>
         ${sectionHeading({
-          eyebrow: 'About us',
-          title: 'Simple courses. Real results.',
+          eyebrow: 'The people behind the courses',
+          title: 'Built by practitioners, for people who want to earn',
           id: 'about-title'
         })}
         <div class="prose">
-          <p>${escapeHtml(site.brand)}, started by Zuhaib Ahmed, teaches practical skills in simple steps — AI automation and faceless content included. Every course is short, clear and built around projects you finish.</p>
-          <p>No filler, no fake promises. You learn something, you build it, you can use it. You can message us on WhatsApp any time — a real person answers — and live classes run on Zoom and Google Meet.</p>
+          <p>${escapeHtml(site.brand)}, started by Zuhaib Ahmed, teaches automation and faceless content the way it is actually done at work — start with a goal, build the system, then improve it until it earns its place.</p>
+          <p>Courses are short, project-led and paced around your schedule. Live classes run on Zoom and Google Meet, and a real person answers on WhatsApp — so you always know what to build next and why it matters.</p>
         </div>
         <a class="text-link" href="/about/">More about how we teach ${icon('arrowRight')}</a>
       </div>
@@ -183,9 +183,9 @@ function render() {
 
   return {
     path: '/index.html',
-    title: `${site.brand} — Live Courses in AI Automation & Faceless Content`,
+    title: `${site.brand} — Learn Skills People Pay For`,
     description:
-      'Live, practical courses in AI automation, faceless content, n8n, ChatGPT and Python. Clear prices, real projects, enrol directly on WhatsApp.',
+      'Learn by doing. Live, practical courses in AI automation, faceless content, n8n, ChatGPT and Python — built by practitioners, paced around you, and focused on skills clients pay for.',
     body,
     jsonLd: [itemList]
   };

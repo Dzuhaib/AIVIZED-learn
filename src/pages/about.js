@@ -12,24 +12,40 @@ const {
 
 const PRINCIPLES = [
   {
-    title: 'Outcome first',
-    text: 'Every course starts from what you will be able to do after it. Nothing is added just to make the syllabus look longer.'
+    title: 'Learn by doing',
+    text: 'Every module ends with something you build. No long theory — you practise from day one.'
   },
   {
-    title: 'Projects over theory',
-    text: 'You learn concepts as you need them. You build early and often, and finish with work you can show.'
+    title: 'Made by practitioners',
+    text: 'Courses are designed by people who run automation systems for real work, not just teach them.'
   },
   {
-    title: 'Honest scope',
-    text: 'I say clearly what a course covers and what it does not. No fake urgency — just the facts you need to decide.'
+    title: 'Learn at your pace',
+    text: 'Live classes and short lessons. Join sessions when they run and learn at your own pace.'
   }
 ];
 
 const VALUE = [
-  { icon: 'layers', title: 'Clear structure', text: 'Each module follows the last, so you always know what to learn next.' },
-  { icon: 'meet', title: 'Live classes', text: 'Join live sessions on Zoom and Google Meet and get your questions answered as you learn.' },
-  { icon: 'users', title: 'Real human support', text: 'Questions go straight to me on WhatsApp — not into a ticket queue.' },
-  { icon: 'sparkle', title: 'Always up to date', text: 'Courses are updated as tools and practices change.' }
+  {
+    icon: 'career',
+    title: 'Skills people pay for',
+    text: 'Automation, AI systems and content systems — the work clients and employers are already hiring for.'
+  },
+  {
+    icon: 'layers',
+    title: 'A portfolio, not just notes',
+    text: 'You finish with real projects you built, ready to show in a proposal, interview or offer.'
+  },
+  {
+    icon: 'meet',
+    title: 'Live classes, your pace',
+    text: 'Join live sessions on Zoom and Google Meet, or catch up with short lessons when your week allows.'
+  },
+  {
+    icon: 'users',
+    title: 'Direct practitioner support',
+    text: 'Questions go to a real person on WhatsApp — not a ticket queue or a chatbot.'
+  }
 ];
 
 function render() {
@@ -42,8 +58,8 @@ function render() {
       <div class="page-hero__copy page-hero__copy--wide">
         ${sectionHeading({
           eyebrow: 'About',
-          title: 'Hi, I’m Zuhaib Ahmed',
-          text: `I created ${escapeHtml(site.brand)} to teach practical AI automation and content skills in simple steps — no wasted time, no inflated claims, no vague content.`,
+          title: 'Practical skills, built by people who use them',
+          text: `${escapeHtml(site.brand)} exists to teach automation and faceless content the shortest honest way — you build real systems, learn from practitioners, and leave with skills clients and employers pay for.`,
           id: 'page-title',
           level: 1
         })}
@@ -53,11 +69,11 @@ function render() {
 
   <section class="section section--bordered" aria-labelledby="philosophy-title">
     <div class="container container--narrow">
-      ${sectionHeading({ eyebrow: 'My philosophy', title: 'How I think about learning', id: 'philosophy-title' })}
+      ${sectionHeading({ eyebrow: 'Our philosophy', title: 'You learn by doing, not by watching', id: 'philosophy-title' })}
       <div class="prose prose--lg">
-        <p>Most online courses start with a long list of topics. I start with your goal: what you should be able to do when the course is finished. Then I build the shortest clear path to it.</p>
-        <p>That is why my courses are focused. I teach a few things properly instead of many things poorly — so you finish with something real you built yourself.</p>
-        <p>I also believe you should be able to talk to a real person. Enrolment and questions happen on WhatsApp, live classes run on Zoom and Google Meet — you always know who you are talking to.</p>
+        <p>Most courses start with a long list of topics. We start with the outcome: what you should be able to build, and what someone will pay you to build it. Then we cut everything that does not get you there.</p>
+        <p>That is why every module ends with something you make. You learn the concept when you need it, apply it immediately, and keep a portfolio of work you can show a client or employer.</p>
+        <p>You are not learning alone either. Live classes run on Zoom and Google Meet, lessons are short enough to fit a busy week, and questions go straight to a real practitioner on WhatsApp.</p>
       </div>
     </div>
   </section>
@@ -65,8 +81,8 @@ function render() {
   <section class="section" aria-labelledby="principles-title">
     <div class="container">
       ${sectionHeading({
-        eyebrow: 'Our approach',
-        title: 'Three principles behind every course',
+        eyebrow: 'How we build courses',
+        title: 'What every course gets right',
         align: 'center',
         id: 'principles-title'
       })}
@@ -87,7 +103,7 @@ function render() {
     <div class="container">
       ${sectionHeading({
         eyebrow: 'What you get',
-        title: 'Everything included',
+        title: 'Skills, support and proof of work',
         id: 'value-title'
       })}
       <ul class="why-grid why-grid--four">
@@ -113,8 +129,8 @@ function render() {
   <section class="section section--cta-plain" aria-label="Next step">
     <div class="container">
       ${ctaBand({
-        title: 'Find your course',
-        text: 'Browse all courses, or message me on WhatsApp if you are not sure where to start.',
+        title: 'Ready to build a skill that pays?',
+        text: 'Browse the courses, pick the one that fits your goal, or message us and we will help you choose.',
         altCta: {
           label: 'Chat on WhatsApp',
           href: waLink(
@@ -129,7 +145,7 @@ function render() {
     path: '/about/index.html',
     title: `About | ${site.brand}`,
     description:
-      'About Zuhaib Ahmed and AIVIZED Learn — practical AI automation and faceless content courses with live classes on Zoom and Google Meet, real projects and WhatsApp support.',
+      'AIVIZED Learn teaches automation and faceless content by doing: practitioner-built courses, live classes on Zoom and Google Meet, short lessons at your pace, and projects that build skills clients pay for.',
     body
   };
 }

@@ -808,6 +808,7 @@ const courses = [
     price: 3000,
     originalPrice: 5000,
     featured: true,
+    enrolled: 14,
     image: '/images/covers/tiktok-faceless-automation.svg',
     shortDescription:
       'Run a faceless TikTok account from scratch. Research, scripts, videos and posting — automated, no face needed.',
@@ -932,6 +933,7 @@ const courses = [
     price: 3000,
     originalPrice: 5000,
     featured: true,
+    enrolled: 9,
     image: '/images/covers/youtube-faceless-automation.svg',
     shortDescription:
       'Build a faceless YouTube channel with one repeatable system. Research, scripts, voiceover, editing and uploads — automated.',
@@ -1056,6 +1058,7 @@ const courses = [
     price: 3000,
     originalPrice: 5000,
     featured: true,
+    enrolled: 11,
     image: '/images/covers/instagram-faceless-automation.svg',
     shortDescription:
       'Grow a faceless Instagram page with a simple system. Carousels, reels, captions and scheduling — automated, no design skills needed.',

@@ -49,7 +49,7 @@ function nav(activePath) {
       ${logo()}
       <nav class="nav" id="site-nav" aria-label="Main navigation">
         <div class="nav__links">${links}</div>
-        <a class="btn btn-primary nav__cta" href="/courses/">Explore Courses</a>
+        <a class="btn btn-primary nav__cta" href="/courses/">Consult Now</a>
       </nav>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
         aria-label="Open menu" data-nav-toggle>
@@ -83,7 +83,7 @@ function footer() {
       <div class="site-footer__grid">
         <div class="site-footer__brand">
           ${logo()}
-          <p class="site-footer__about">${escapeHtml(site.tagline)} Practical, expert-led courses you can study at your own pace — with direct support on WhatsApp.</p>
+          <p class="site-footer__about">${escapeHtml(site.tagline)} Practitioner-built courses, live classes and short lessons at your pace — with direct support on WhatsApp.</p>
         </div>
         <nav class="site-footer__col" aria-label="Quick links">
           <h2 class="site-footer__heading">Quick Links</h2>
@@ -106,7 +106,7 @@ function footer() {
       </div>
       <div class="site-footer__bottom">
         <p>&copy; ${new Date().getFullYear()} ${escapeHtml(site.brand)}. All rights reserved.</p>
-        <p class="site-footer__note">Course showcase &amp; enquiry website — enrolment is completed directly via WhatsApp.</p>
+        <p class="site-footer__note">Project-led courses built by practitioners — enrolment and questions happen directly on WhatsApp.</p>
       </div>
     </div>
   </footer>`;
@@ -116,7 +116,7 @@ function mobileDock(activePath) {
   const items = [
     { label: 'Home', href: '/', icon: 'home' },
     { label: 'Courses', href: '/courses/', icon: 'book' },
-    { label: 'Contact', href: '/contact/', icon: 'mail' }
+    { label: 'Earning', href: '/earning/', icon: 'career' }
   ];
 
   const isActive = (href) =>

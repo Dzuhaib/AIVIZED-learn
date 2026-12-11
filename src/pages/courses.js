@@ -26,8 +26,8 @@ function render() {
       <div class="page-hero__copy">
         ${sectionHeading({
           eyebrow: 'All courses',
-          title: 'Browse all courses',
-          text: 'Clear prices and full syllabus on every page. Filter or search to find your course, then enrol on WhatsApp.',
+          title: 'Pick the skill you want to be paid for',
+          text: 'Every course is project-led, built by practitioners and paced around your schedule. Filter or search, then enrol on WhatsApp when you are ready.',
           id: 'page-title',
           level: 1
         })}
@@ -60,7 +60,7 @@ function render() {
 
       <div class="catalog-empty" data-course-empty data-bundle-single hidden>
         <p class="catalog-empty__title">No courses match your search</p>
-        <p class="catalog-empty__text">Try a different keyword or clear the filters.</p>
+        <p class="catalog-empty__text">Try another keyword, clear the filters, or message us on WhatsApp and we will point you to the right course.</p>
         <button class="btn btn-secondary" type="button" data-filter-reset>Show all courses</button>
       </div>
 
@@ -74,7 +74,7 @@ function render() {
     name: bundle.title,
     description: `All 3 faceless automation courses — TikTok, YouTube and Instagram — bundled for ${formatPrice(
       bundle.price
-      )}. Live classes on Zoom and Google Meet, enrol on WhatsApp.`,
+      )}. Project-led lessons, practitioner-built systems and skills people pay for. Live classes on Zoom and Google Meet, enrol on WhatsApp.`,
     url: `${site.siteUrl}/courses/`,
     image: [`${site.siteUrl}/images/covers/tiktok-faceless-automation.svg`],
     offers: {
@@ -89,9 +89,9 @@ function render() {
 
   return {
     path: '/courses/index.html',
-    title: `All Courses — AI Automation, Faceless Content & n8n | ${site.brand}`,
+    title: `All Courses — Skills People Pay For | ${site.brand}`,
     description:
-      'Browse all courses — AI automation, faceless content, n8n, ChatGPT, Python and AI agents. Live classes on Zoom and Google Meet, clear prices, enrol on WhatsApp.',
+      'Project-led courses in AI automation, faceless content, n8n, ChatGPT, Python and AI agents. Built by practitioners, paced around you, with live classes and direct WhatsApp help.',
     body,
     ogType: 'website',
     jsonLd: [bundleSchema]

@@ -43,6 +43,7 @@ function courseHero(course) {
             ${categoryChip(course.category)}
             <span class="chip chip--level">${escapeHtml(course.level)}</span>
             ${museChip()}
+            ${course.enrolled ? `<span class="chip chip--enrolled">${icon('users')}<span>${course.enrolled} students enrolled</span></span>` : ''}
             ${isSoon ? '<span class="chip chip--soon">Coming soon</span>' : ''}
           </div>
           <h1 class="course-hero__title" id="course-title">${escapeHtml(course.title)}</h1>
@@ -82,8 +83,8 @@ function courseHero(course) {
           </div>
           <p class="course-hero__note">${icon('whatsapp')}<span>${
             isSoon
-              ? 'Launching soon — message us on WhatsApp and we will let you know the moment enrolment opens.'
-              : 'Enrol or ask questions on WhatsApp — a real person replies.'
+              ? 'Launching soon — message us on WhatsApp and we will tell you the moment enrolment opens.'
+              : 'Enrol or ask questions on WhatsApp — a real practitioner replies.'
           }</span></p>
           ${
             isSoon
@@ -103,7 +104,7 @@ function overviewSection(course) {
   return `
   <section class="section" aria-labelledby="overview-title">
     <div class="container container--narrow">
-      ${sectionHeading({ eyebrow: 'Course overview', title: 'What this course is about', id: 'overview-title' })}
+      ${sectionHeading({ eyebrow: 'Course overview', title: 'What this course helps you build', id: 'overview-title' })}
       <div class="prose prose--lg">
         ${course.description.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
       </div>
@@ -118,8 +119,8 @@ function outcomesSection(course) {
     <div class="container">
       ${sectionHeading({
         eyebrow: 'Learning outcomes',
-        title: "What you'll learn",
-        text: 'By the end of this course, you will be able to:',
+        title: "What you'll be able to do",
+        text: 'By the end of this course, you will have built and be able to:',
         id: 'outcomes-title'
       })}
       ${outcomeList(course.outcomes)}
@@ -140,8 +141,8 @@ function curriculumSection(course) {
     <div class="container container--narrow">
       ${sectionHeading({
         eyebrow: 'Course curriculum',
-        title: 'Modules & lessons',
-        text: `${course.curriculum.length} modules, structured to take you from the first concept to a finished project.`,
+        title: 'Build along, module by module',
+        text: `${course.curriculum.length} modules, each ending in something you make — so you finish with a working project, not just notes.`,
         id: 'curriculum-title'
       })}
       <div id="curriculum" class="anchor-target"></div>
@@ -161,7 +162,7 @@ function audienceSection(course) {
     <div class="container">
       ${sectionHeading({
         eyebrow: 'Who is this for',
-        title: 'Is this course right for you?',
+        title: 'Who this course is for',
         id: 'audience-title'
       })}
       <div class="two-panels">
@@ -186,8 +187,8 @@ function benefitsSection(course) {
     <div class="container">
       ${sectionHeading({
         eyebrow: 'Course benefits',
-        title: 'What you gain',
-        text: 'Real value that lasts beyond the final lesson.',
+        title: 'Why these skills pay',
+        text: 'Learn by doing, from practitioners, at your pace — and finish with work clients and employers value.',
         align: 'center',
         id: 'benefits-title'
       })}
@@ -276,11 +277,11 @@ function render(course) {
       <div class="container">
         ${ctaBand({
           title: course.comingSoon
-            ? 'Interested in This Course?'
-            : 'Ready to Start?',
+            ? 'Want This Skill When It Opens?'
+            : 'Start Building This Skill',
           text: course.comingSoon
             ? 'This course launches soon. Message us on WhatsApp and we will tell you the moment enrolment opens.'
-            : 'Message us on WhatsApp to enrol or ask questions — we reply personally and help you get started.',
+            : 'Message us on WhatsApp to enrol or ask questions — we reply personally and help you build from day one.',
           course
         })}
       </div>

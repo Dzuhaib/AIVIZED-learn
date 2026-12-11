@@ -2,7 +2,7 @@
 
 module.exports = {
   brand: 'AIVIZED Learn',
-  tagline: 'Live, practical courses in AI automation and faceless content.',
+  tagline: 'Learn by doing. Build skills people pay for.',
   whatsappNumber: '923390349804',
   whatsappDisplay: '+92 339 0349804',
   email: 'info@aivized.com',
@@ -13,7 +13,7 @@ module.exports = {
   nav: [
     { label: 'Home', href: '/' },
     { label: 'All Courses', href: '/courses/' },
-    { label: 'About', href: '/about/' },
+    { label: 'Earning', href: '/earning/' },
     { label: 'Contact', href: '/contact/' }
   ]
 };

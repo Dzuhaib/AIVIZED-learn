@@ -57,11 +57,11 @@ function buttonSecondary(href, label, extraClass = '') {
   return `<a class="btn btn-secondary${extraClass ? ' ' + extraClass : ''}" href="${href}">${label}</a>`;
 }
 
-function whatsappButton(course, label = 'Enquire About This Course', extraClass = '', message = null) {
+function whatsappButton(course, label = 'Ask About This Course', extraClass = '', message = null) {
   const href = course
     ? courseWaLink(course, message)
     : waLink(
-        "Hi, I'd like to know more about your courses. Could you please share the details?"
+        "Hi, I'd like to know more about your courses and which one fits my goal. Could you please share the details?"
       );
   return (
     `<a class="btn btn-whatsapp${extraClass ? ' ' + extraClass : ''}" href="${href}" ` +
@@ -112,7 +112,7 @@ function museCallout() {
       <span class="muse-callout__icon" aria-hidden="true">${icon('sparkle')}</span>
       <div class="muse-callout__body">
         <p class="muse-callout__title">Muse AI account included free</p>
-        <p class="muse-callout__text">Every enrolment comes with a free Muse AI account — no extra cost, ready within minutes of joining.</p>
+        <p class="muse-callout__text">Every enrolment comes with a free Muse AI account — the tool we use to build systems faster, at no extra cost.</p>
       </div>
     </div>`;
 }
@@ -173,6 +173,7 @@ function courseCard(course) {
         <ul class="course-card__meta">
           <li>${icon('clock')}<span>${escapeHtml(course.duration)}</span></li>
           <li>${icon('layers')}<span>${course.curriculum.length} modules</span></li>
+          ${course.enrolled ? `<li>${icon('users')}<span>${course.enrolled} enrolled</span></li>` : ''}
         </ul>
         <p class="course-card__muse">${icon('sparkle')}<span>Muse AI account included free</span></p>
         ${
@@ -272,9 +273,9 @@ function benefitGrid(benefits) {
 /* -------------------------------------------------------------- cta band */
 
 function ctaBand({
-  title = 'Ready to Start?',
-  text = 'Browse the courses, pick your fit and enrol on WhatsApp — it only takes a few minutes.',
-  ctaLabel = 'Browse Courses',
+  title = 'Ready to Build a Skill That Pays?',
+  text = 'Pick the course that fits your goal, or message us on WhatsApp and we will help you choose — it only takes a few minutes.',
+  ctaLabel = 'Consult Now',
   ctaHref = '/courses/',
   course = null,
   altCta = null
@@ -300,12 +301,22 @@ function ctaBand({
 
   return `
     <div class="cta-band" data-animate>
+      <div class="cta-band__glow" aria-hidden="true"></div>
+      <div class="cta-band__grid" aria-hidden="true"></div>
       <div class="cta-band__copy">
-        <p class="cta-band__kicker">Next step</p>
+        <p class="cta-band__kicker"><span class="cta-band__pulse" aria-hidden="true"></span>Start building</p>
         <h2 class="cta-band__title">${escapeHtml(title)}</h2>
         <p class="cta-band__text">${escapeHtml(text)}</p>
+        ${action}
       </div>
-      ${action}
+      <div class="cta-band__visual" aria-hidden="true">
+        <span class="cta-band__orbit cta-band__orbit--outer"></span>
+        <span class="cta-band__orbit cta-band__orbit--inner"></span>
+        <span class="cta-band__core">${icon('play')}</span>
+        <span class="cta-band__float cta-band__float--spark">${icon('sparkle')}</span>
+        <span class="cta-band__float cta-band__float--wa">${icon('whatsapp')}</span>
+        <span class="cta-band__float cta-band__float--check">${icon('check')}</span>
+      </div>
     </div>`;
 }
 
@@ -314,10 +325,10 @@ function ctaBand({
 function bundleToggle() {
   return `
     <div class="bundle-bar" data-bundle-toggle>
-      <span class="bundle-bar__label">Choose how you buy</span>
+      <span class="bundle-bar__label">Choose your path</span>
       <div class="bundle-switch" role="group" aria-label="Choose single courses or the faceless bundle">
         <span class="bundle-switch__thumb" aria-hidden="true"></span>
-        <button class="bundle-switch__option is-active" type="button" data-bundle-mode="single" aria-pressed="true">Single courses</button>
+        <button class="bundle-switch__option is-active" type="button" data-bundle-mode="single" aria-pressed="true">Single course</button>
         <button class="bundle-switch__option" type="button" data-bundle-mode="bundle" aria-pressed="false">
           <span class="bundle-switch__label-long">Faceless bundle</span>
           <span class="bundle-switch__label-short">Bundle</span>
@@ -350,7 +361,7 @@ function bundlePanel() {
         <div class="bundle-card__head">
           <span class="chip chip--bundle">Bundle deal</span>
           <h3 class="bundle-card__title">All 3 faceless courses. One price.</h3>
-          <p class="bundle-card__text">Get the full faceless content system — TikTok, YouTube and Instagram — in one pack and save ${escapeHtml(formatPrice(bundle.savings))}.</p>
+          <p class="bundle-card__text">Build the full faceless content system — TikTok, YouTube and Instagram — in one pack, and save ${escapeHtml(formatPrice(bundle.savings))} while you learn by doing.</p>
         </div>
         <ul class="bundle-card__list">${items}</ul>
       </div>
@@ -361,7 +372,7 @@ function bundlePanel() {
         </p>
         <span class="bundle-card__save">You save ${escapeHtml(formatPrice(bundle.savings))}</span>
         <a class="btn btn-whatsapp btn--lg bundle-card__cta" href="${waLink(message)}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')}<span>Get the Bundle</span></a>
-        <p class="bundle-card__note">Live classes · Pay on WhatsApp · Support included</p>
+        <p class="bundle-card__note">Live classes · Pay on WhatsApp · Practitioner support</p>
       </div>
     </article>`;
 }
@@ -393,7 +404,7 @@ function bundlePopup() {
         <span class="promo-popup__kicker">Limited-time offer</span>
       </div>
       <h2 class="promo-popup__title" id="promo-popup-title">All 3 faceless courses. One price.</h2>
-      <p class="promo-popup__text">TikTok, YouTube and Instagram automation in one pack — with a <strong>Muse AI account included free</strong>.</p>
+      <p class="promo-popup__text">Build the full TikTok, YouTube and Instagram content system in one pack — with a <strong>Muse AI account included free</strong>.</p>
       <ul class="promo-popup__list">${items}</ul>
       <div class="promo-popup__deal">
         <div class="promo-popup__deal-copy">
@@ -404,7 +415,7 @@ function bundlePopup() {
       </div>
       <a class="btn btn-whatsapp btn--lg promo-popup__cta" href="${waLink(message)}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')}<span>Get the Bundle</span></a>
       <button class="promo-popup__dismiss" type="button" data-popup-close>Maybe later</button>
-      <p class="promo-popup__note">Muse AI account free · Live classes · Pay on WhatsApp</p>
+      <p class="promo-popup__note">Muse AI account free · Live classes · Pay on WhatsApp · Learn by doing</p>
     </div>
   </div>`;
 }
