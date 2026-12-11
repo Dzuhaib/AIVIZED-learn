@@ -1963,6 +1963,41 @@ ul, ol, dl {
   line-height: 1.5;
 }
 
+.bundle-card__muse {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: var(--space-4) 0 0;
+  padding: 10px 12px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+}
+
+.bundle-card__muse .muse-logo {
+  gap: 7px;
+}
+
+.bundle-card__muse .muse-logo__img {
+  width: 26px;
+  height: 26px;
+}
+
+.bundle-card__muse .muse-logo__word {
+  font-size: 0.9375rem;
+}
+
+.bundle-card__muse-text {
+  color: var(--text-2);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.bundle-card__muse-text strong {
+  color: var(--accent-2);
+  font-weight: 600;
+}
+
 @media (max-width: 900px) {
   .bundle-card {
     grid-template-columns: minmax(0, 1fr);
@@ -2239,6 +2274,41 @@ body.popup-open {
   font-size: 0.75rem;
   text-align: center;
   line-height: 1.5;
+}
+
+.promo-popup__muse {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: var(--space-4) 0 0;
+  padding: 10px 12px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+}
+
+.promo-popup__muse .muse-logo {
+  gap: 7px;
+}
+
+.promo-popup__muse .muse-logo__img {
+  width: 24px;
+  height: 24px;
+}
+
+.promo-popup__muse .muse-logo__word {
+  font-size: 0.9375rem;
+}
+
+.promo-popup__muse-text {
+  color: var(--text-2);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.promo-popup__muse-text strong {
+  color: var(--accent-2);
+  font-weight: 600;
 }
 
 @media (max-width: 520px) {

@@ -369,6 +369,13 @@ function bundlePanel() {
           <p class="bundle-card__text">Build the full faceless content system — TikTok, YouTube and Instagram — in one pack, and save ${escapeHtml(formatPrice(bundle.savings))} while you learn by doing.</p>
         </div>
         <ul class="bundle-card__list">${items}</ul>
+        <p class="bundle-card__muse">
+          <span class="muse-logo">
+            <img class="muse-logo__img" src="/images/muse-logo.png" alt="" width="26" height="26" loading="lazy" decoding="async">
+            <span class="muse-logo__word">Muse</span>
+          </span>
+          <span class="bundle-card__muse-text"><strong>AI account included free</strong> with the bundle</span>
+        </p>
       </div>
       <div class="bundle-card__buy">
         <p class="bundle-card__deal">
@@ -411,6 +418,13 @@ function bundlePopup() {
       <h2 class="promo-popup__title" id="promo-popup-title">All 3 faceless courses. One price.</h2>
       <p class="promo-popup__text">Build the full TikTok, YouTube and Instagram content system in one pack — with a <strong>Muse AI account included free</strong>.</p>
       <ul class="promo-popup__list">${items}</ul>
+      <p class="promo-popup__muse">
+        <span class="muse-logo">
+          <img class="muse-logo__img" src="/images/muse-logo.png" alt="" width="24" height="24" loading="lazy" decoding="async">
+          <span class="muse-logo__word">Muse</span>
+        </span>
+        <span class="promo-popup__muse-text"><strong>AI account included free</strong></span>
+      </p>
       <div class="promo-popup__deal">
         <div class="promo-popup__deal-copy">
           <span class="promo-popup__compare">3 courses separately <s class="price-old">${escapeHtml(formatPrice(bundle.comparePrice))}</s></span>
